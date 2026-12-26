@@ -10,7 +10,7 @@
   <h1>🚀 FKLauncher</h1>
   <p><b>Eight game stores. One library.</b></p>
   <p><i>Finds the games you have installed on Steam, Epic, Xbox, EA, Ubisoft, GOG, Rockstar and Riot, and opens them from one place, with their cover, hours and achievements.</i></p>
-  <p><a href="https://fk-launcher.vercel.app">fk-launcher.vercel.app</a></p>
+  <p><a href="https://fklauncher.duckdns.org">fklauncher.duckdns.org</a></p>
 </div>
 
 ---
@@ -76,7 +76,7 @@ Add any executable with its name and an optional cover, from a file or a URL.
   <h1>🚀 FKLauncher (Español)</h1>
   <p><b>Ocho tiendas de juegos. Una biblioteca.</b></p>
   <p><i>Encuentra solo los juegos que tienes instalados en Steam, Epic, Xbox, EA, Ubisoft, GOG, Rockstar y Riot, y los abre desde un mismo sitio, con su portada, sus horas y sus logros.</i></p>
-  <p><a href="https://fk-launcher.vercel.app">fk-launcher.vercel.app</a></p>
+  <p><a href="https://fklauncher.duckdns.org">fklauncher.duckdns.org</a></p>
 </div>
 
 ---
