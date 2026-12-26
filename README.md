@@ -1,134 +1,117 @@
 <div align="center">
-  <h3>🌍 English | <a href="#-fklauncher-español">🇪🇸 Español</a></h3>
+
+<img src="assets/logo.png" alt="" width="96">
+
+# FK Launcher
+
+**Nine game stores. One library.**
+
+[![Latest version](https://img.shields.io/github/v/release/FaKiNmc/Fk-launcher?label=version&color=3b6cf6)](https://github.com/FaKiNmc/Fk-launcher/releases/latest)
+![Windows 10 and 11, 64-bit](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-3b6cf6)
+
+[**Download for Windows**](https://github.com/FaKiNmc/Fk-launcher/releases/latest) · [Website and live demo](https://fklauncher.duckdns.org/en) · [Changelog](https://github.com/FaKiNmc/Fk-launcher/releases)
+
+English · [Español](README.es.md)
+
 </div>
 
+<img src="assets/home.webp" alt="FK Launcher home screen: the last game played, the ones to continue, friends playing now and game news" width="100%">
+
+FK Launcher is a free Windows app that finds the games you have installed on Steam, Epic Games, Xbox, EA, Ubisoft, GOG, Rockstar, Riot and HoYoPlay, and opens them from one place. It works as soon as you install it, with no account and no ads.
+
+> [!NOTE]
+> The app is in Spanish for now, and so are the screenshots.
+
+## Features
+
+**Library**
+- Installed games show up by themselves and leave when you uninstall them.
+- An EA or Ubisoft game bought on Steam appears only once.
+- Games on an unplugged drive stay on the list, marked as unavailable.
+- Any other `.exe` can be added by hand, with its own cover art.
+- Search with `Ctrl+K`, filters, tags, and grid or list view.
+
+**Game pages**
+- Playtime, achievements still to unlock (easiest first), DLC, mods and what has changed since you last played.
+- "Can my PC run it?" compares a game's requirements with your PC, on your PC.
+
+**Steam (optional)**
+- Friends and what they are playing, with an alert when the ones you choose start a game.
+- Deals on your wishlist and the free games of the moment.
+- You sign in on Steam's official page.
+
+**Statistics**
+- Your week, your most played games and how your hours split between stores.
+
+**Your style**
+- Seven accent colours or any you like, and an interface size from 90 to 130 %.
+- Your own picture or video as background, or your Wallpaper Engine ones.
+- Mini mode: search, press Enter and play.
+
+**Discord**
+- Shows the game you are playing in your Discord status.
+
+## Screenshots
+
+| Library with your own background | Game page |
+| :---: | :---: |
+| <img src="assets/library.webp" alt="Library in grid view, with store filters over a custom background"> | <img src="assets/game.webp" alt="Game page with playtime, status and achievements"> |
+| **Steam** | **Statistics** |
+| <img src="assets/steam.webp" alt="Steam section with friends, wishlist deals and who is playing now"> | <img src="assets/stats.webp" alt="Statistics with hours played, the week and the most played games"> |
+
+<div align="center">
 <br>
-
-<div align="center">
-  <img src="assets/main.png" alt="FKLauncher 3.0 home screen" width="100%">
-  <br><br>
-  <h1>🚀 FKLauncher</h1>
-  <p><b>Eight game stores. One library.</b></p>
-  <p><i>Finds the games you have installed on Steam, Epic, Xbox, EA, Ubisoft, GOG, Rockstar and Riot, and opens them from one place, with their cover, hours and achievements.</i></p>
-  <p><a href="https://fklauncher.duckdns.org">fklauncher.duckdns.org</a></p>
-</div>
-
----
-
-## 📖 Overview
-
-**FKLauncher** is a free Windows desktop app that brings together all your game clients (Steam, Epic Games, Xbox / Game Pass, EA, Ubisoft, GOG, Rockstar and Riot). It detects your installed games automatically, launches each one through its own store, and lets you add any other `.exe` yourself.
-
-> 💡 **Want to try it out?**
-> **[Download the latest version (FKLauncher v3.0.0)](https://github.com/FaKiNmc/Fk-launcher/releases/latest)** for Windows 10 and 11 (64-bit). FKLauncher is in Spanish for now.
-> If you already have 2.0.3, it updates itself.
-
-### Latest Version: v3.0.0 (Complete overhaul)
-*   **New interface:** Home with "Continue playing", library in grid or list view, tags, a Launchers tab, and a full-screen page for each game.
-*   **Backgrounds:** Your own image or video, a translucent window, or your Wallpaper Engine wallpapers, with rotation.
-*   **Steam account (optional):** Sign in on Steam's official page to see the games you own even if they are not installed, with all their achievements.
-*   **Now playing:** Detects the open game in any store and counts its playtime, also for games outside Steam.
-*   **Discord in depth:** Cover, store icon, hours and achievements in your Rich Presence, with a live preview of how others see you.
-*   **Report a bug:** Send a bug or a suggestion from Settings, with an optional diagnostic report you can review first, and follow its status.
-*   **Safer:** Games are launched by their id (the interface never sends paths or commands), the window runs sandboxed with a strict content security policy, and no secret keys ship inside the .exe.
-
----
-
-## ✨ Features
-
-- 🎮 **Unified Game Library:** All your installed games in one place, in grid or list view, with filters by store and status.
-- 🔗 **Platform Detection:** Rewritten scanners for `Steam`, `Epic Games`, `Xbox / Game Pass`, `EA App`, `Ubisoft`, `GOG`, `Rockstar` and `Riot Games`. A game bought on Steam but run through EA or Ubisoft shows up only once.
-- ➕ **Add Custom Games:** Add any standalone `.exe`, with a clean suggested name and your own cover.
-- 🖼️ **Covers:** Taken from your own Steam install first, then from the Steam and Epic stores and IGDB.
-- ⏱️ **Hours and Achievements:** Playtime, last session and achievements, with "Most played" and "Recently played" sorting. Hours can be edited by hand.
-- 🎨 **Customization:** Accent and background colors, font and cover size, and animated backgrounds.
-- 🔍 **Quick Search:** Find any game instantly with `Ctrl+K`.
-- 🔒 **Privacy:** No mandatory account and no ads. A single anonymous install number is sent to count users, and you can turn it off.
-
----
-
-## 📸 Screenshots
-
-### Settings & Customization
-Settings are organized by section: general, appearance, backgrounds, platforms, Steam account, Discord, updates, shortcuts and bug reports.
-<img src="assets/settings.png" alt="FKLauncher settings, Appearance section" width="80%">
-
-### Adding Custom Games
-Add any executable with its name and an optional cover, from a file or a URL.
-<img src="assets/add_game.png" alt="Add game dialog" width="80%">
-
-*Screenshots of the real 3.0. The games and their covers are made up.*
-
----
----
-
+<img src="assets/mini.webp" alt="Mini mode: a small window with a search box and the list of games" width="260">
 <br>
-
-<div align="center">
-  <h3><a href="#-fklauncher">🌍 English</a> | 🇪🇸 Español</h3>
+<sub>Mini mode. The games and friends in the screenshots are made up.</sub>
 </div>
 
-<br>
+## Installation
 
-<div align="center">
-  <img src="assets/main.png" alt="Inicio de FKLauncher 3.0" width="100%">
-  <br><br>
-  <h1>🚀 FKLauncher (Español)</h1>
-  <p><b>Ocho tiendas de juegos. Una biblioteca.</b></p>
-  <p><i>Encuentra solo los juegos que tienes instalados en Steam, Epic, Xbox, EA, Ubisoft, GOG, Rockstar y Riot, y los abre desde un mismo sitio, con su portada, sus horas y sus logros.</i></p>
-  <p><a href="https://fklauncher.duckdns.org">fklauncher.duckdns.org</a></p>
-</div>
+**Requirements:** Windows 10 or 11, 64-bit.
 
----
+1. Download `FKLauncher-Setup-x.y.z.exe` from the [latest release](https://github.com/FaKiNmc/Fk-launcher/releases/latest).
+2. Open it. The installer is not digitally signed, so Windows may say it protected your PC: press **More info** and then **Run anyway**.
+3. FK Launcher reads your stores and builds your library.
 
-## 📖 Descripción General
+New versions download by themselves. Press **Instalar y reiniciar** ("Install and restart") and the app opens again once updated.
 
-**FKLauncher** es una aplicación gratuita de escritorio para Windows que reúne todas tus tiendas de juegos (Steam, Epic Games, Xbox / Game Pass, EA, Ubisoft, GOG, Rockstar y Riot). Detecta tus juegos instalados, abre cada uno con su propia tienda y te deja añadir cualquier otro `.exe` a mano.
+To try what's coming next, turn on **Recibir versiones beta** ("Receive beta versions") in Settings (*Ajustes*).
 
-> 💡 **¿Quieres probarlo?**
-> **[Descarga la última versión (FKLauncher v3.0.0)](https://github.com/FaKiNmc/Fk-launcher/releases/latest)** para Windows 10 y 11 (64 bits).
-> Si ya tienes la 2.0.3, te llega sola.
+## Privacy and security
 
-### Versión Actual: v3.0.0 (Renovación completa)
-*   **Interfaz nueva:** Inicio con «Seguir jugando», biblioteca en cuadrícula o lista, etiquetas, pestaña Launchers y ficha de cada juego a pantalla completa.
-*   **Fondos:** Imagen o vídeo propio, ventana translúcida o tus fondos de Wallpaper Engine, con rotación.
-*   **Cuenta de Steam (opcional):** Inicia sesión en la página oficial de Steam y verás los juegos que tienes aunque no estén instalados, con todos sus logros.
-*   **Jugando ahora:** Detecta el juego abierto en cualquier tienda y cuenta su tiempo, también en los que no son de Steam.
-*   **Discord a fondo:** Portada, icono de la tienda, horas y logros en tu Rich Presence, con una vista previa en vivo de cómo te ven los demás.
-*   **Reportar un fallo:** Envía un fallo o una sugerencia desde Ajustes, con un informe de diagnóstico opcional que ves antes de mandarlo, y sigue su estado.
-*   **Más seguro:** Los juegos se abren por su identificador (la interfaz nunca envía rutas ni comandos), la ventana funciona aislada con una política de seguridad de contenido estricta y el .exe no lleva claves secretas dentro.
+- **No account required.** Signing in with Steam is optional.
+- **No ads.**
+- **Your PC's details stay on it** when you check whether it can run a game.
+- **Anonymous usage statistics:** a random number and the app version, to count how many people use it. You can turn them off in Settings, under **Estadísticas anónimas de uso**.
+- **Isolated interface:** the window runs in Electron's sandbox, with no direct access to the system.
 
----
+## FAQ
 
-## ✨ Características Principales
+<details>
+<summary><b>Do the stores need to be open?</b></summary>
 
-- 🎮 **Biblioteca Unificada:** Todos tus juegos instalados en un mismo sitio, en cuadrícula o lista, con filtros por tienda y estado.
-- 🔗 **Detección de Plataformas:** Escáneres reescritos para `Steam`, `Epic Games`, `Xbox / Game Pass`, `EA App`, `Ubisoft`, `GOG`, `Rockstar` y `Riot Games`. Un juego comprado en Steam que se abre con EA o Ubisoft sale una sola vez.
-- ➕ **Añadir Juegos Personalizados:** Añade cualquier `.exe` con un nombre propuesto limpio y tu propia portada.
-- 🖼️ **Portadas:** Primero del propio Steam de tu PC, y si falta alguna, de las tiendas de Steam y Epic y de IGDB.
-- ⏱️ **Horas y Logros:** Tiempo jugado, última partida y logros, con los órdenes «Más jugado» y «Jugado recientemente». Las horas se pueden editar a mano.
-- 🎨 **Personalización:** Colores de acento y fondo, tamaño de letra y de portadas, y fondos animados.
-- 🔍 **Búsqueda Rápida:** Encuentra cualquier juego al instante con `Ctrl+K`.
-- 🔒 **Privacidad:** Sin cuenta obligatoria y sin anuncios. Solo se envía un número anónimo de instalación para contar usuarios, y lo puedes apagar.
+No. FK Launcher reads what is already installed. When you press Play, that game's store opens by itself if the game needs it.
+</details>
 
----
+<details>
+<summary><b>If I uninstall it, do I lose my games?</b></summary>
 
-## 📸 Capturas de Pantalla
+No. FK Launcher doesn't touch your games: they stay in their stores as always.
+</details>
 
-### Configuración y Personalización
-Los ajustes van por secciones: general, apariencia, fondo, plataformas, cuenta de Steam, Discord, actualizaciones, atajos y reportar un fallo.
-<img src="assets/settings.png" alt="Ajustes de FKLauncher, sección Apariencia" width="80%">
+<details>
+<summary><b>Is the source code available?</b></summary>
 
-### Añadir Juegos Personalizados
-Añade cualquier ejecutable con su nombre y una portada opcional, desde un archivo o una URL.
-<img src="assets/add_game.png" alt="Ventana para añadir un juego" width="80%">
+No. This repository is for downloads, release notes and updates.
+</details>
 
-*Capturas de la 3.0 de verdad. Los juegos y sus portadas son inventados.*
+## Support
 
----
+Report a bug or send a suggestion from the app, in Settings, under **Reportar un fallo** ("Report a bug"). You can review the diagnostic report before sending it.
 
-<div align="center">
-  <i>Developed to keep gaming simple, clean, and unified.</i>
-  <br><br>
-  <p>© 2026 Ismael Pérez (FKShield). All Rights Reserved.</p>
-</div>
+## Legal
+
+© 2026 Ismael Pérez (FKShield). All rights reserved.
+
+FK Launcher is not affiliated with Valve, Epic Games, Microsoft, EA, Ubisoft, CD PROJEKT, Rockstar Games, Riot Games, HoYoverse or Discord. All trademarks belong to their owners.
